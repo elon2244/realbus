@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Blue rounded badge -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M34,26h40c5.5,0 10,4.5 10,10v34c0,5.5 -4.5,10 -10,10h-40c-5.5,0 -10,-4.5 -10,-10v-34c0,-5.5 4.5,-10 10,-10z" />
+    <!-- Bus windshield -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,36h40v18h-40z" />
+    <!-- Bus headlights -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M38,63m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M70,63m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <!-- Bus grill -->
+    <path
+        android:fillColor="#93C5FD"
+        android:pathData="M46,61h16v4h-16z" />
+    <!-- Bus wheels -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M34,80h8v5h-8z" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M66,80h8v5h-8z" />
+</vector>

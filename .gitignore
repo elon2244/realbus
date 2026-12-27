@@ -1,0 +1,11 @@
+# Gradle & Android build outputs
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+*.iml
+.DS_Store
+.idea/
+
+# Keep root RealBus.apk optional or tracked via Releases
+RealBus.apk
